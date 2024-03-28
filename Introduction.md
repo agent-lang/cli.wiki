@@ -22,6 +22,8 @@ Everything is a function in Agent Lang, including information request (String ->
 
 If types match, tools can be composed naturally by LLM. For example, interaction with user can happen when filling **any** String.
 
+User can register client tools with CLI, further extending the capabilities of agent.
+
 ## Example: Generate `tool.conf`
 
 Agent Lang can generate a `tool.conf` step by step, querying user in unspecified parts:
