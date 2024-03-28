@@ -24,8 +24,8 @@ Register a tool with CLI:
 
 ```
 # agent tool add --help
-Usage: agent tool add <path_to_tool.json>
-# agent tool add ~/agent/coder.json
+Usage: agent tool add <path_to_tool.conf>
+# agent tool add ~/agent/coder.conf
 ```
 
 A typical `tool.conf` is as follows:
