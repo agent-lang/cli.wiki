@@ -8,11 +8,13 @@ Request LLM with CLI:
 
 ```
 # agent write --help
-Usage: agent write <description> <type>
+Usage: agent write <description> [type]
 # agent write "A function that passes test 'test_add'" "Tested Code"
 ```
 
 If you set the type to `String`, the agent will function as a normal LLM, directly generating the output.
+
+If you leave the type blank, the agent will generate the type from the prompt and all avaliable types.
 
 In order to generate more semantic entities (like `Code`), you need to register **tools** for it.
 
